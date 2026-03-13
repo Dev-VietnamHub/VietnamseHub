@@ -10170,7 +10170,7 @@ while true do
 end
 
 task.spawn(function()
-    while task.wait(0.01) do
+    while task.wait(0.0001) do
         -- Só executa se o toggle estiver ativado
         if _G.AutoAttack then
             local _Character = game.Players.LocalPlayer.Character
