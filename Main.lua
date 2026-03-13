@@ -10348,8 +10348,8 @@ end
 
 v496:AddSlider({
 	Title = "Speed",
-	Min = 26,
-	Max = 300,
+	Min = 30,
+	Max = 350,
 	Default = getgenv().WalkSpeedValue,
 	Callback = function(v1137)
 		getgenv().WalkSpeedValue = v1137
@@ -10738,6 +10738,7 @@ local v1218 = {
     "SUB2UNCLEKIZARU",
     "TANTAIGAMING",
     "THEGREATACE"
+    "LIGHTNINGABUSE"
 }
 v496:AddButton({
     Title = "Codes",
